@@ -16,7 +16,31 @@
   <a href="#next-mission"><img src="assets/art/nav-05-next-mission.svg" width="160" alt="05 · Next mission: let's build"></a>
 </p>
 
-<h2 id="the-human"><a href="#the-human"><img src="assets/art/section-01-the-human.svg" width="100%" alt="01 — The human behind the system"></a></h2>
+<h2 id="the-human"><a href="#the-human"><img src="assets/art/section-01-the-human.svg" width="100%" alt="01 — The human ## 🛡️ Security Research & Open Source
+
+I build AI-powered applications and contribute to
+the security and reliability of open-source software
+through responsible disclosure and code contributions.
+
+### Security Research
+
+| Project | Recognition | Reference |
+|---|---|---|
+| Apache Airflow | CVE-2026-146860 · Independent Reporter | [Advisory](https://lists.apache.org/thread/lyhs2168vo72lo3jf6f87h6nhwgpv6fr) |
+| pretix | CVE-2026-101274 | [CVE Record](https://www.cve.org/CVERecord?id=CVE-2026-101274) |
+
+### Open Source Contributions
+
+- [pretix — PR #6708](https://github.com/pretix/pretix/pull/6708)
+- [Langfuse — PR #19565](https://github.com/langfuse/langfuse/pull/19565)
+
+### Hackathon Achievements
+
+🏆 Code Carnival 3.0 — First Prize in Track
+
+Led Team Defect Hunters to build DefectGuard AI,
+a computer vision application for steel surface
+defect detection using YOLO. behind the system"></a></h2>
 
 <p align="center">
   <img src="assets/art/profile-panel.svg" width="100%" alt="Operator profile: Ravi Gohel, B.Tech CSE (AI and ML) student. Student by chapter, builder by instinct. Open to work: AI/ML, Python and GenAI internships and jobs, remote or in India; also hackathons and collaboration. A neural-network diagram maps interests — practical AI, machine learning, computer vision, GenAI, RAG, automation and full-stack development — into intelligent systems.">
