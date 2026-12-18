@@ -1,11 +1,12 @@
 <picture id="top">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-static.png">
-  <img src="assets/hero.gif" width="100%" alt="Ravi Gohel — animated hero. Huge stacked lettering reads RAVI GOHEL. beside a ray-marched 3D torus that tumbles around a glowing crystal, with orbiting particles above a perspective grid. Masthead: RG, Engineering Intelligence. Role: AI / ML engineer. Tagline: Student by chapter. Builder by instinct. Terminal: ravi@neural-forge ~ /mission, > turn_ideas_into_intelligent_systems(). Status: open to work.">
+  <img src="assets/hero.gif" width="100%" alt="Ravi Gohel • AI/ML engineering • Student by chapter. Builder by instinct.">
 </picture>
 
 <p align="center">
-  <b>Ravi Gohel</b> · AI / ML engineer in the making · B.Tech CSE (AI &amp; ML) student<br>
-  Practical AI, computer vision, GenAI and RAG — and the full-stack products around them. <b>Open to work.</b>
+  <b>Ravi Gohel · AI/ML student and open-source contributor</b><br>
+  I build Python applications that detect defects in video, forecast revenue and answer questions about documents.<br>
+  <b>Open to internships and junior roles in India or remotely.</b>
 </p>
 
 <p align="center">
@@ -16,42 +17,50 @@
   <a href="#next-mission"><img src="assets/art/nav-05-next-mission.svg" width="160" alt="05 · Next mission: let's build"></a>
 </p>
 
-<h2 id="the-human"><a href="#the-human"><img src="assets/art/section-01-the-human.svg" width="100%" alt="01 — The human ## 🛡️ Security Research & Open Source
+<h2 id="the-human"><a href="#the-human"><img src="assets/art/section-01-the-human.svg" width="100%" alt="01 — The human behind the system"></a></h2>
 
-I build AI-powered applications and contribute to
-the security and reliability of open-source software
-through responsible disclosure and code contributions.
+I’m studying Computer Science and Engineering at Marwadi University, specializing in AI and machine learning. My favorite part of a project is connecting a model to the person who’ll use it. For a camera app, that means making detections easy to review as the video plays. For a document assistant, it starts with finding the right passage.
 
-### Security Research
+Code Carnival 3.0 · First place in our track
 
-| Project | Recognition | Reference |
-|---|---|---|
-| Apache Airflow | CVE-2026-146860 · Independent Reporter | [Advisory](https://lists.apache.org/thread/lyhs2168vo72lo3jf6f87h6nhwgpv6fr) |
-| pretix | CVE-2026-101274 | [CVE Record](https://www.cve.org/CVERecord?id=CVE-2026-101274) |
+I led Team Defect Hunters during a 36-hour hackathon. We built DefectGuard AI, a web app that uses YOLO to spot surface defects in steel. My contribution added live camera detection and made the preview faster.
 
-### Open Source Contributions
+Responsible disclosure
 
-- [pretix — PR #6708](https://github.com/pretix/pretix/pull/6708)
-- [Langfuse — PR #19565](https://github.com/langfuse/langfuse/pull/19565)
+Project
 
-### Hackathon Achievements
+My involvement
 
-🏆 Code Carnival 3.0 — First Prize in Track
+Public reference
 
-Led Team Defect Hunters to build DefectGuard AI,
-a computer vision application for steel surface
-defect detection using YOLO. behind the system"></a></h2>
+Apache Airflow
+
+I was one of several researchers who independently reported a connection-testing issue. The fix shipped in 3.4.1.
+
+CVE-2026-146860
+
+pretix
+
+I reported an issue involving OpenID Connect in customer sign-in.
+
+CVE-2026-101274
+
+Open-source pull requests
+
+pretix #6708 · Langfuse #19565
+
+<details>
+<summary>More about my interests and availability</summary>
 
 <p align="center">
   <img src="assets/art/profile-panel.svg" width="100%" alt="Operator profile: Ravi Gohel, B.Tech CSE (AI and ML) student. Student by chapter, builder by instinct. Open to work: AI/ML, Python and GenAI internships and jobs, remote or in India; also hackathons and collaboration. A neural-network diagram maps interests — practical AI, machine learning, computer vision, GenAI, RAG, automation and full-stack development — into intelligent systems.">
 </p>
 
-I'm **Ravi Gohel**, a B.Tech Computer Science & Engineering (AI & ML) student who learns by building. I like practical AI that leaves the notebook: machine learning, computer vision, GenAI and retrieval-augmented generation (RAG), automation, and the full-stack products that put them in front of people.
-
-- **Looking for:** AI/ML, Python and GenAI internships or jobs, remote or in India.
-- **Up for:** hackathons, side projects and collaboration.
+</details>
 
 <h2 id="build-archive"><a href="#build-archive"><img src="assets/art/section-02-build-archive.svg" width="100%" alt="02 — The build archive"></a></h2>
+
+For computer vision, start with GuardianVision AI. For retrieval-augmented generation, explore Enterprise RAG OS.
 
 <p align="center">
   <a href="https://github.com/ravigohel142996/NeuroCore-AI-The-Autonomous-Decision-Engine-for-Businesses"><img src="assets/art/card-neurocore-ai.svg" width="410" alt="NeuroCore AI — business forecasting, anomalies and decision intelligence. Revenue forecasts, churn prediction, cost-anomaly detection and decision simulation in a Streamlit dashboard. Python, scikit-learn, Prophet, Streamlit. Opens the source repository."></a>
@@ -65,17 +74,49 @@ I'm **Ravi Gohel**, a B.Tech Computer Science & Engineering (AI & ML) student wh
 </p>
 
 <details>
-<summary><b>Plain-text project index</b> — the same six builds as a table</summary>
-<br>
+<summary>Compare all six projects and their tools</summary>
 
-| # | Project | Focus | Built with | Source |
-| :-- | :-- | :-- | :-- | :-- |
-| 02.1 | **NeuroCore AI** | Business forecasting, anomalies and decision intelligence | Python · scikit-learn · Prophet · Streamlit | [NeuroCore-AI](https://github.com/ravigohel142996/NeuroCore-AI-The-Autonomous-Decision-Engine-for-Businesses) |
-| 02.2 | **Orbital Sentinel** | Earth-risk intelligence, data streams and AI reasoning | FastAPI · Kafka · Gemini · Streamlit | [Orbital-Sentinel-Earth-AI](https://github.com/ravigohel142996/Orbital-Sentinel-Earth-AI) |
-| 02.3 | **GuardianVision AI** | Computer vision for PPE violations and workplace safety | YOLO11 · OpenCV · FastAPI · Docker | [GuardianVision-AI](https://github.com/ravigohel142996/GuardianVision-AI) |
-| 02.4 | **LoanGuardian AI** | Lending risk, compliance and origination | Python · Streamlit · risk scoring · KYC/AML | [LoanGuardian-AI](https://github.com/ravigohel142996/LoanGuardian-AI) |
-| 02.5 | **Enterprise RAG OS** | Retrieval-augmented generation and Groq workflows | ChromaDB · Groq · LLaMA 3 · Jupyter | [enterprise-rag-os](https://github.com/ravigohel142996/enterprise-rag-os) |
-| 02.6 | **Relief Mate AI** | Disaster-support information and assistance | Gemini · Streamlit · React · Tailwind | [Relief_mate_ai](https://github.com/ravigohel142996/Relief_mate_ai) |
+Repository
+
+What it does
+
+Main tools
+
+NeuroCore AI
+
+Forecasts revenue and flags unusual costs in a dashboard
+
+Python · scikit-learn · Prophet · Streamlit
+
+Orbital Sentinel
+
+Maps disaster risk and provides voice alerts
+
+FastAPI · Kafka · Gemini · Streamlit
+
+GuardianVision AI
+
+Flags missing protective equipment in video streams
+
+YOLO11 · OpenCV · FastAPI · Docker
+
+LoanGuardian AI
+
+Combines credit scoring with loan monitoring
+
+Python · Streamlit · risk scoring · KYC/AML
+
+Enterprise RAG OS
+
+Retrieves document passages to answer questions
+
+ChromaDB · Groq · LLaMA 3 · Jupyter
+
+Relief Mate AI
+
+Summarizes requests for disaster relief and helps prioritize them
+
+Gemini · Streamlit · React · Tailwind
 
 </details>
 
@@ -85,8 +126,25 @@ I'm **Ravi Gohel**, a B.Tech Computer Science & Engineering (AI & ML) student wh
   <img src="assets/art/toolbox.svg" width="100%" alt="Toolkit — what I build with: Python, JavaScript, HTML and CSS, React, Node.js, Streamlit, MySQL, Jupyter, Git and GitHub, Linux, VS Code. Exploring — frontiers I am learning, not claiming to have mastered: machine learning, computer vision, GenAI and RAG.">
 </p>
 
-**Build with:** Python · JavaScript · HTML/CSS · React · Node.js · Streamlit · MySQL · Jupyter · Git/GitHub · Linux · VS Code<br>
-**Exploring:** machine learning · computer vision · GenAI / RAG
+Area
+
+Tools I use
+
+Machine learning and vision
+
+Python, scikit-learn, Prophet, YOLO, OpenCV
+
+Retrieval and generation
+
+ChromaDB, Groq, Gemini
+
+APIs and interfaces
+
+FastAPI, Streamlit, React, JavaScript, Node.js
+
+Data and development
+
+MySQL, Kafka, Jupyter, Docker, Git, Linux
 
 <h2 id="proof-of-work"><a href="#proof-of-work"><img src="assets/art/section-04-proof-of-work.svg" width="100%" alt="04 — Proof of work"></a></h2>
 
@@ -94,9 +152,11 @@ I'm **Ravi Gohel**, a B.Tech Computer Science & Engineering (AI & ML) student wh
   <img src="assets/github-metrics.svg" width="100%" alt="Dated GitHub snapshot from the public REST API: count of public original repositories (forks excluded), stars on them, primary languages by repository count, and the three most recently pushed projects. The exact numbers and the snapshot date are printed in the image.">
 </p>
 
-<p align="center"><sub>Generated from GitHub’s public REST API by <code>scripts/update_metrics.py</code> and refreshed weekly by a GitHub Action — a dated snapshot, not live telemetry.</sub></p>
+<p align="center"><sub>A weekly GitHub Action runs <code>scripts/update_metrics.py</code>. The snapshot shows public repositories, stars, languages and recent activity as of the date shown.</sub></p>
 
 <h2 id="next-mission"><a href="#next-mission"><img src="assets/art/section-05-next-mission.svg" width="100%" alt="05 — Next mission: let's build"></a></h2>
+
+I’m looking for AI/ML, Python or GenAI roles where I can work on computer vision, retrieval or automation. I’m also up for hackathons and open-source collaborations. If you’re building something in these areas, I’d love to hear what you’re working on.
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ravi-gohel/"><img src="assets/art/contact-linkedin.svg" width="272" alt="LinkedIn — linkedin.com/in/ravi-gohel. Connect."></a>
@@ -105,7 +165,6 @@ I'm **Ravi Gohel**, a B.Tech Computer Science & Engineering (AI & ML) student wh
 </p>
 
 <p align="center">
-  Hiring for an AI/ML, Python or GenAI role, or putting a hackathon team together? Let's talk.<br>
   <a href="https://www.linkedin.com/in/ravi-gohel/">LinkedIn</a> · <a href="https://portfolioravigohel.netlify.app/">Portfolio</a> · <a href="mailto:ravi.n.gohel811@gmail.com">ravi.n.gohel811@gmail.com</a>
 </p>
 
@@ -115,5 +174,5 @@ I'm **Ravi Gohel**, a B.Tech Computer Science & Engineering (AI & ML) student wh
 
 <p align="center">
   <a href="#top">↑ Back to top</a><br>
-  <sub>Every image here is rendered from code in <code>scripts/</code>. Type: Space Grotesk and Space Mono, SIL Open Font License 1.1.</sub>
+  <sub>Artwork generated with code in <code>scripts/</code> · Space Grotesk and Space Mono · SIL Open Font License 1.1</sub>
 </p>
